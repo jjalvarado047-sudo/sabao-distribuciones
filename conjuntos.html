@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SABAO Distribuciones — aseo para tu conjunto, por WhatsApp</title>
+<meta name="description" content="Dotación de aseo para conjuntos residenciales en Bogotá, con cotización y pedido por WhatsApp. SABAO Distribuciones despacha en 3 días hábiles.">
+<link rel="canonical" href="https://jjalvarado047-sudo.github.io/sabao-distribuciones/conjuntos.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SABAO Distribuciones — aseo para tu conjunto, por WhatsApp">
+<meta property="og:description" content="Dotación de aseo para conjuntos residenciales en Bogotá, con cotización y pedido por WhatsApp. SABAO Distribuciones despacha en 3 días hábiles.">
+<meta property="og:url" content="https://jjalvarado047-sudo.github.io/sabao-distribuciones/conjuntos.html">
+<meta name="claude:search" content="Página de aterrizaje de SABAO DISTRIBUCIONES, una distribuidora de insumos de aseo para conjuntos residenciales en Bogotá. Muestra cómo pedir por WhatsApp con cotización automática, las líneas de producto, la cobertura y preguntas frecuentes. Verde botella, amarillo hipoclorito y azul trapero, con tipografía condensada de rótulo de bodega, etiquetas de referencia como en un almacén y una tira de boleta perforada. Incluye una maqueta de conversación real de WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:ital,wght@0,600;0,700;0,900;1,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* Color: el mismo frasco de la operación (tablero y chat), para que el sitio, el chat y el tablero se vean como una sola marca */
+    --frasco: #163A33;      /* verde botella — ancla, texto, fondo oscuro */
+    --papel: #FFFFFF;
+    --baldosa: #E8EEEB;     /* franjas de sección, como baldosa recién trapeada */
+    --salvia: #5F766F;      /* texto secundario */
+    --linea: #CBD7D2;
+    --hipoclorito: #F3C623; /* acento de acción — botón de WhatsApp */
+    --hipoclorito-tinta: #4A3B00;
+    --trapero: #2F6FA8;     /* acento secundario — enlaces, cobertura */
+    --vencido: #A9473B;     /* uso raro */
+    --radio: 10px;
+    /* Tipografía: rótulo de bodega (Big Shoulders Display, con su itálica para el único quiebre editorial) + texto de negocio legible (Public Sans) */
+    --display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+    --cuerpo: "Public Sans", -apple-system, sans-serif;
+    color-scheme: light;
+  }
+  /* Layout: cada sección cambia de estructura a propósito (chat, boleta perforada, chevrón, etiquetas de bodega, lista con eje)
+     en vez de repetir la misma tarjeta; un solo quiebre tipográfico grande parte el recorrido a la mitad. */
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--papel); color: var(--frasco);
+    font-family: var(--cuerpo); font-size: 16px; line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-family: var(--display); font-weight: 800; line-height: 0.95; text-wrap: balance; margin: 0; letter-spacing: 0.2px; }
+  p { margin: 0; }
+  a { color: inherit; }
+  img, svg { max-width: 100%; display: block; }
+  :focus-visible { outline: 3px solid var(--trapero); outline-offset: 2px; }
+  .envolver { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+  @media (max-width: 460px) { .envolver { padding: 0 18px; } }
+
+  .boton {
+    display: inline-flex; align-items: center; gap: 10px; font-family: var(--cuerpo); font-weight: 700;
+    font-size: 1.02rem; padding: 14px 26px; border-radius: 999px; border: none; cursor: pointer;
+    text-decoration: none; white-space: nowrap;
+  }
+  .boton.whatsapp { background: var(--hipoclorito); color: var(--hipoclorito-tinta); }
+  .boton.whatsapp:hover { background: #ffd23f; }
+  .boton.fantasma { background: transparent; color: var(--papel); border: 1.5px solid rgba(244,248,246,.5); }
+  .boton.fantasma:hover { border-color: var(--papel); }
+  .boton svg { width: 20px; height: 20px; flex: none; }
+
+  /* ---------- encabezado ---------- */
+  header.sitio { position: sticky; top: 0; z-index: 20; background: var(--frasco); color: #F4F8F6; }
+  .barra { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 0; }
+  .marca { display: flex; align-items: baseline; gap: 10px; font-family: var(--display); font-size: 1.5rem; font-weight: 800; letter-spacing: .3px; }
+  .marca span { font-family: var(--cuerpo); font-size: .7rem; font-weight: 600; color: #A9C2BA; letter-spacing: .4px; }
+  nav.principal { display: flex; gap: 28px; font-weight: 600; font-size: .95rem; }
+  nav.principal a { color: #DCE8E3; text-decoration: none; }
+  nav.principal a:hover { color: #F4F8F6; }
+  .barra .boton.whatsapp { padding: 10px 20px; font-size: .92rem; }
+  @media (max-width: 860px) { nav.principal { display: none; } }
+
+  /* ---------- hero ---------- */
+  .hero { background: var(--frasco); color: #F4F8F6; padding: 60px 0 0; overflow: clip; }
+  .hero .envolver { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; padding-bottom: 52px; }
+  @media (max-width: 920px) { .hero .envolver { grid-template-columns: 1fr; gap: 44px; } .hero { padding-top: 40px; } }
+  .hero h1 { font-size: clamp(2.3rem, 4.6vw, 3.6rem); }
+  .hero .ribete { display: inline-flex; align-items: center; gap: 8px; background: rgba(243,198,35,.14); color: var(--hipoclorito); border: 1px solid rgba(243,198,35,.4); border-radius: 999px; padding: 6px 16px 6px 12px; font-weight: 700; font-size: .82rem; margin-bottom: 22px; }
+  .hero .ribete i { width: 7px; height: 7px; border-radius: 50%; background: var(--hipoclorito); flex: none; }
+  .hero p.intro { margin-top: 22px; font-size: 1.14rem; color: #CBDBD5; max-width: 46ch; }
+  .hero .acciones { margin-top: 34px; display: flex; gap: 14px; flex-wrap: wrap; }
+
+  .escena { position: relative; }
+  /* el sello de aprobación, como un timbre de bodega girado sobre el teléfono */
+  .sello {
+    position: absolute; top: -14px; right: -6px; width: 96px; height: 96px; border-radius: 50%;
+    border: 2.5px dashed rgba(243,198,35,.55); color: var(--hipoclorito); display: flex; align-items: center;
+    justify-content: center; text-align: center; transform: rotate(-11deg); z-index: 2; font-family: var(--display);
+    font-weight: 800; font-size: .74rem; line-height: 1.15; letter-spacing: .3px; padding: 6px;
+    background: rgba(22,58,51,.55); backdrop-filter: blur(1px);
+  }
+  @media (max-width: 920px) { .sello { right: 8px; } }
+
+  /* maqueta del chat — contenido real del agente */
+  .telefono { background: #0E2622; border-radius: 34px; padding: 14px; box-shadow: 0 30px 70px rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.06); max-width: 340px; margin: 0 auto; }
+  .pantalla { background: #D9E4DE; border-radius: 22px; overflow: hidden; }
+  .pantalla .topchat { background: var(--frasco); color: #F4F8F6; padding: 14px 16px; display: flex; align-items: center; gap: 10px; font-size: .88rem; font-weight: 700; }
+  .pantalla .topchat .foto { width: 30px; height: 30px; border-radius: 50%; background: var(--hipoclorito); color: var(--hipoclorito-tinta); display: flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 800; }
+  .pantalla .topchat small { display: block; font-weight: 500; color: #A9C2BA; font-size: .72rem; }
+  .hilo { padding: 16px 12px; display: flex; flex-direction: column; gap: 8px; min-height: 360px; }
+  .burbuja { max-width: 86%; padding: 9px 13px; border-radius: 14px; font-size: .82rem; line-height: 1.4; }
+  .burbuja.agente { background: var(--papel); color: #1E3833; align-self: flex-start; border-bottom-left-radius: 3px; }
+  .burbuja.cliente { background: #CFF2B9; color: #163A33; align-self: flex-end; border-bottom-right-radius: 3px; }
+  .burbuja b { color: var(--frasco); }
+  /* la burbuja de la cotización se recorta como el borde perforado de un recibo real */
+  .burbuja.recibo {
+    border-bottom: none; position: relative; padding-bottom: 14px;
+    mask-image: radial-gradient(circle 4px at 10px 100%, transparent 98%, #000 100%),
+                radial-gradient(circle 4px at 26px 100%, transparent 98%, #000 100%),
+                radial-gradient(circle 4px at 42px 100%, transparent 98%, #000 100%);
+    mask-composite: intersect; -webkit-mask-composite: source-in;
+  }
+
+  /* ---------- tira de boleta: los hechos como un talonario perforado ---------- */
+  .boleta { background: var(--baldosa); border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+  .boleta .envolver { display: grid; grid-template-columns: repeat(4, 1fr); }
+  @media (max-width: 760px) { .boleta .envolver { grid-template-columns: 1fr 1fr; } }
+  .corte {
+    position: relative; padding: 26px 22px; display: flex; gap: 12px; align-items: flex-start;
+    border-left: 1px dashed var(--linea);
+  }
+  .corte:first-child, .corte:nth-child(2n+1) { border-left: none; }
+  @media (max-width: 760px) { .corte:nth-child(2n+1) { border-left: none; } .corte:nth-child(2n) { border-left: 1px dashed var(--linea); } }
+  .corte::before, .corte::after {
+    content: ""; position: absolute; left: -7px; width: 14px; height: 14px; border-radius: 50%; background: var(--papel);
+    border: 1px solid var(--linea);
+  }
+  .corte:first-child::before, .corte:first-child::after,
+  .corte:nth-child(2n+1)::before, .corte:nth-child(2n+1)::after { display: none; }
+  .corte::before { top: -8px; } .corte::after { bottom: -8px; }
+  @media (max-width: 760px) { .corte:nth-child(2n)::before, .corte:nth-child(2n)::after { display: block; } }
+  .corte svg { width: 24px; height: 24px; flex: none; color: var(--trapero); margin-top: 2px; }
+  .corte b { display: block; font-size: .95rem; }
+  .corte span { font-size: .84rem; color: var(--salvia); }
+
+  /* ---------- secciones generales ---------- */
+  section { padding: 84px 0; }
+  @media (max-width: 760px) { section { padding: 56px 0; } }
+  .rotulo { font-weight: 700; font-size: .82rem; letter-spacing: .3px; color: var(--trapero); margin-bottom: 10px; }
+  .titulo-seccion { font-size: clamp(1.8rem, 3vw, 2.5rem); max-width: 22ch; }
+  .intro-seccion { margin-top: 16px; color: var(--salvia); font-size: 1.05rem; max-width: 58ch; }
+
+  /* pasos: el chevrón de etapas del tablero, aquí como proceso real de 3 pasos */
+  .pasos { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+  @media (max-width: 820px) { .pasos { grid-template-columns: 1fr; gap: 14px; } }
+  .paso { position: relative; background: var(--frasco); color: #F4F8F6; padding: 30px 30px 30px 40px; clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 50%, calc(100% - 22px) 100%, 0 100%, 22px 50%); }
+  .paso:first-child { clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 50%, calc(100% - 22px) 100%, 0 100%); border-radius: var(--radio) 0 0 var(--radio); }
+  .paso:last-child { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 22px 50%); border-radius: 0 var(--radio) var(--radio) 0; }
+  .paso + .paso { margin-left: -10px; }
+  .paso:nth-child(2) { background: #1D4A41; }
+  .paso:nth-child(3) { background: #24584D; }
+  @media (max-width: 820px) { .paso, .paso:first-child, .paso:last-child { clip-path: none; border-radius: var(--radio); margin-left: 0; padding: 26px 24px; } }
+  .paso b.num { font-family: var(--display); font-size: 2.4rem; color: var(--hipoclorito); display: block; }
+  .paso h3 { font-size: 1.15rem; margin-top: 6px; }
+  .paso p { margin-top: 10px; font-size: .92rem; color: #BFD4CD; }
+
+  /* ---------- quiebre editorial: una sola frase grande a media página ---------- */
+  .quiebre { background: var(--papel); padding: 36px 0 96px; }
+  .quiebre .envolver { position: relative; max-width: 920px; }
+  .quiebre .marca-cita { position: absolute; top: -56px; left: -12px; font-family: var(--display); font-size: 9rem; color: var(--baldosa); font-weight: 900; line-height: 1; z-index: 0; user-select: none; }
+  .quiebre blockquote { position: relative; margin: 0 0 0 4ch; font-family: var(--display); font-style: italic; font-weight: 700; font-size: clamp(1.6rem, 3.6vw, 2.7rem); line-height: 1.12; color: var(--frasco); text-wrap: balance; }
+  .quiebre footer.firma { margin: 22px 0 0 4ch; font-family: var(--cuerpo); font-weight: 600; font-size: .92rem; color: var(--salvia); }
+  @media (max-width: 600px) { .quiebre blockquote, .quiebre footer.firma { margin-left: 0; } .quiebre .marca-cita { display: none; } }
+
+  /* catálogo: líneas de producto con etiqueta de bodega */
+  .catalogo { background: var(--baldosa); background-image: radial-gradient(circle, rgba(22,58,51,.06) 1px, transparent 1.2px); background-size: 16px 16px; }
+  .lineas { margin-top: 44px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  @media (max-width: 860px) { .lineas { grid-template-columns: 1fr 1fr; } }
+  .linea { background: var(--papel); border: 1px solid var(--linea); border-radius: var(--radio); overflow: hidden; }
+  .linea .etiqueta { display: flex; align-items: center; justify-content: space-between; padding: 8px 14px; font-family: var(--display); font-weight: 700; font-size: .84rem; letter-spacing: .3px; color: #F4F8F6; }
+  .linea:nth-child(1) .etiqueta { background: var(--trapero); }
+  .linea:nth-child(2) .etiqueta { background: var(--frasco); }
+  .linea:nth-child(3) .etiqueta { background: #5F766F; }
+  .linea:nth-child(4) .etiqueta { background: var(--vencido); }
+  .linea .cuerpo { padding: 22px; }
+  .linea svg { width: 30px; height: 30px; color: var(--frasco); }
+  .linea h3 { font-size: 1.02rem; margin-top: 14px; font-family: var(--cuerpo); font-weight: 700; }
+  .linea p { margin-top: 6px; font-size: .86rem; color: var(--salvia); }
+  .linea ul { margin: 12px 0 0; padding: 0; list-style: none; font-size: .82rem; color: var(--salvia); }
+  .linea li { padding: 3px 0; border-top: 1px dashed var(--linea); }
+  .linea li:first-child { border-top: none; }
+
+  /* por qué: lista con eje, no tarjetas */
+  .ventajas { position: relative; margin-top: 48px; padding-left: 26px; border-left: 1.5px solid var(--linea); }
+  .ventaja { position: relative; padding-bottom: 36px; }
+  .ventaja:last-child { padding-bottom: 0; }
+  .ventaja::before { content: ""; position: absolute; left: -31px; top: 3px; width: 11px; height: 11px; border-radius: 50%; background: var(--hipoclorito); border: 2px solid var(--frasco); }
+  .ventaja h3 { font-size: 1.1rem; font-family: var(--cuerpo); font-weight: 700; display: flex; align-items: center; gap: 10px; }
+  .ventaja h3 svg { width: 20px; height: 20px; color: var(--trapero); flex: none; }
+  .ventaja p { margin-top: 8px; font-size: .95rem; color: var(--salvia); max-width: 56ch; }
+
+  /* cobertura */
+  .cobertura { background: var(--frasco); color: #F4F8F6; }
+  .cobertura .envolver { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+  @media (max-width: 820px) { .cobertura .envolver { grid-template-columns: 1fr; } }
+  .zonas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .zonas span { background: rgba(244,248,246,.08); border: 1px solid rgba(244,248,246,.18); padding: 7px 14px; border-radius: 999px; font-size: .86rem; }
+  .cobertura .intro-seccion { color: #BFD4CD; }
+  .cobertura .rotulo { color: var(--hipoclorito); }
+
+  /* preguntas frecuentes */
+  .faq { max-width: 760px; margin-top: 40px; display: flex; flex-direction: column; gap: 10px; }
+  details { border: 1px solid var(--linea); border-radius: var(--radio); padding: 4px 20px; background: var(--papel); }
+  details[open] { border-color: var(--trapero); }
+  summary { padding: 18px 0; font-weight: 700; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; align-items: center; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-family: var(--display); font-size: 1.6rem; color: var(--trapero); line-height: 1; flex: none; }
+  details[open] summary::after { content: "–"; }
+  details p { padding-bottom: 20px; color: var(--salvia); font-size: .94rem; max-width: 62ch; }
+
+  /* el filo diagonal que separa el cierre, como la cinta de precaución de una bodega */
+  .filo { height: 14px; background: repeating-linear-gradient(-45deg, var(--hipoclorito) 0 22px, var(--frasco) 22px 44px); }
+
+  /* cierre */
+  .cierre { background: var(--hipoclorito); color: var(--hipoclorito-tinta); }
+  .cierre .envolver { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .cierre h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); max-width: 18ch; }
+  .cierre .boton.whatsapp { background: var(--frasco); color: #F4F8F6; }
+  .cierre .boton.whatsapp:hover { background: #1D4A41; }
+
+  footer.pie { background: #0E2622; color: #9FB8B1; padding: 40px 0 28px; font-size: .86rem; }
+  footer.pie .envolver { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  footer.pie .marca { color: #F4F8F6; font-size: 1.1rem; }
+  footer.pie nav { display: flex; gap: 18px; flex-wrap: wrap; }
+  footer.pie a { text-decoration: none; color: #9FB8B1; }
+  footer.pie a:hover { color: #F4F8F6; }
+  footer.pie .ayuda { margin-top: 16px; font-size: .8rem; color: #6F8D86; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .aparece { animation: subir .5s ease both; }
+    @keyframes subir { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+
+<!-- Número de WhatsApp Business de SABAO: cámbialo aquí por el real antes de compartir la página -->
+<script>
+  const WHATSAPP_NUMERO = "573000000000"; // TODO: reemplazar por el número real de WhatsApp Business
+  const WHATSAPP_MSJ = encodeURIComponent("Hola, quiero hacer un pedido de insumos de aseo para mi conjunto residencial.");
+  const ENLACE_WHATSAPP = `https://wa.me/${WHATSAPP_NUMERO}?text=${WHATSAPP_MSJ}`;
+</script>
+
+<header class="sitio">
+  <div class="envolver barra">
+    <a class="marca" href="index.html" style="text-decoration:none;">SABAO <span>DISTRIBUCIONES</span></a>
+    <nav class="principal">
+      <a href="index.html">Inicio</a>
+      <a href="#catalogo">Qué vendemos</a>
+      <a href="#como-pedir">Cómo pedir</a>
+      <a href="#cobertura">Cobertura</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="boton whatsapp" id="btn-header" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.33 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.38-.49.08-1.11.11-1.8-.11a16.5 16.5 0 0 1-1.65-.61c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.17.01.41-.07.65.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.3.48-.14.17-.3.37-.43.5-.14.14-.3.3-.13.58.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.64.77 1.92.91.29.14.48.21.55.33.07.12.07.68-.17 1.35Z"/></svg>
+      Pedir por WhatsApp
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="envolver">
+      <div class="aparece">
+        <span class="ribete"><i></i>Atención por WhatsApp · agente + asesores</span>
+        <h1>Dotación de aseo para tu conjunto, sin salir del chat.</h1>
+        <p class="intro">Escribe qué necesitas, recibe tu cotización con el valor de cada producto y aprueba el pedido. SABAO despacha a tu conjunto en 3 días hábiles, con factura electrónica.</p>
+        <div class="acciones">
+          <a class="boton whatsapp" id="btn-hero" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.33 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.38-.49.08-1.11.11-1.8-.11a16.5 16.5 0 0 1-1.65-.61c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.17.01.41-.07.65.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.3.48-.14.17-.3.37-.43.5-.14.14-.3.3-.13.58.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.64.77 1.92.91.29.14.48.21.55.33.07.12.07.68-.17 1.35Z"/></svg>
+            Empezar un pedido
+          </a>
+          <a class="boton fantasma" href="#como-pedir">Ver cómo funciona</a>
+        </div>
+      </div>
+
+      <div class="escena aparece" style="animation-delay:.1s">
+        <div class="sello" aria-hidden="true">NADA SE<br>DESPACHA<br>SIN TU OK</div>
+        <div class="telefono">
+          <div class="pantalla">
+            <div class="topchat">
+              <div class="foto">S</div>
+              <div><div>SABAO Distribución</div><small>Cuenta de empresa</small></div>
+            </div>
+            <div class="hilo">
+              <div class="burbuja agente">¡Hola Sandra! 👋 Bienvenido a <b>SABAO DISTRIBUCIONES</b>, insumos de aseo para conjuntos residenciales.</div>
+              <div class="burbuja agente">¿En qué te podemos ayudar? Responde con el número:<br>1️⃣ Hacer un pedido<br>2️⃣ Solicitar una cotización<br>3️⃣ Solicitar una factura<br>4️⃣ Consultar un pedido<br>5️⃣ Hablar con un asesor</div>
+              <div class="burbuja cliente">1</div>
+              <div class="burbuja agente">🧴 ¿Qué producto necesitas? Escribe uno a la vez, con la cantidad si quieres.</div>
+              <div class="burbuja cliente">10 galones de hipoclorito</div>
+              <div class="burbuja agente">¿Cuál presentación prefieres?<br>1. Hipoclorito 5,25%<br>2. Hipoclorito 10%<br>3. Hipoclorito 15%</div>
+              <div class="burbuja cliente">2</div>
+              <div class="burbuja agente recibo">📄 Aquí está tu cotización (COT248) 👇<br><b>[Cotización.pdf]</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="boleta">
+      <div class="envolver">
+        <div class="corte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12l6 6L20 6"/></svg>
+          <div><b>Cotización al instante</b><span>con el precio de cada producto, antes de confirmar</span></div>
+        </div>
+        <div class="corte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg>
+          <div><b>Despacho en 3 días hábiles</b><span>desde que apruebas el pedido</span></div>
+        </div>
+        <div class="corte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+          <div><b>Factura electrónica</b><span>según el régimen de tu copropiedad</span></div>
+        </div>
+        <div class="corte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          <div><b>Seguimiento con ID</b><span>consulta tu pedido cuando quieras</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-pedir">
+    <div class="envolver">
+      <div class="rotulo">Cómo pedir</div>
+      <h2 class="titulo-seccion">Del mensaje a la bodega, en tres pasos</h2>
+      <p class="intro-seccion">Todo el pedido se hace por chat. No hay formularios largos ni llamadas: el agente te guía y un asesor entra cuando lo necesitas.</p>
+      <div class="pasos">
+        <div class="paso"><b class="num">1</b><h3>Escribe por WhatsApp</h3><p>Dinos el nombre de tu conjunto y los productos que necesitas, o envía tu lista en una foto.</p></div>
+        <div class="paso"><b class="num">2</b><h3>Recibe tu cotización</h3><p>El agente arma la cotización en Alegra y te la envía en PDF con el valor de cada producto.</p></div>
+        <div class="paso"><b class="num">3</b><h3>Aprueba y te despachamos</h3><p>Confirmas por chat y el pedido pasa directo a alistamiento, con tu número de seguimiento.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quiebre">
+    <div class="envolver">
+      <div class="marca-cita" aria-hidden="true">&rdquo;</div>
+      <blockquote>Nadie debería quedarse sin hipoclorito por una llamada que nadie contestó.</blockquote>
+      <footer class="firma">Por eso el chat responde solo, cualquier día, a cualquier hora.</footer>
+    </div>
+  </section>
+
+  <section class="catalogo" id="catalogo">
+    <div class="envolver">
+      <div class="rotulo">Qué vendemos</div>
+      <h2 class="titulo-seccion">Insumos de aseo para toda la copropiedad</h2>
+      <p class="intro-seccion">Las mismas referencias que usa el personal de servicios generales, por galón, cuñete o caneca.</p>
+      <div class="lineas">
+        <div class="linea">
+          <div class="etiqueta"><span>LÍNEA 01</span><span>DESINFECCIÓN</span></div>
+          <div class="cuerpo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 2h6v4l3 4v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V10l3-4V2Z"/><path d="M9 2h6"/></svg>
+            <h3>Para zonas comunes y parqueaderos</h3>
+            <ul><li>Hipoclorito 5,25% / 10% / 15%</li><li>Creolina concentrada</li><li>Alcohol al 70%</li></ul>
+          </div>
+        </div>
+        <div class="linea">
+          <div class="etiqueta"><span>LÍNEA 02</span><span>ASEO GENERAL</span></div>
+          <div class="cuerpo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21l6-6"/><path d="M9.5 15.5 14 11a4 4 0 1 0-5-5L4.5 10.5"/><path d="M14 11l6 6"/></svg>
+            <h3>Para pisos y mantenimiento diario</h3>
+            <ul><li>Escobas y traperos</li><li>Cera y limpiapisos</li><li>Jabón multiusos</li></ul>
+          </div>
+        </div>
+        <div class="linea">
+          <div class="etiqueta"><span>LÍNEA 03</span><span>PAPELERÍA</span></div>
+          <div class="cuerpo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+            <h3>Para baños sociales y zonas comunes</h3>
+            <ul><li>Papel higiénico</li><li>Toalla de manos</li><li>Jabón de manos en galón</li></ul>
+          </div>
+        </div>
+        <div class="linea">
+          <div class="etiqueta"><span>LÍNEA 04</span><span>DOTACIÓN</span></div>
+          <div class="cuerpo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 4h10l1 4H6l1-4Z"/><path d="M6 8h12l-1.2 11a2 2 0 0 1-2 1.8H9.2A2 2 0 0 1 7.2 19L6 8Z"/></svg>
+            <h3>Para el personal de servicios generales</h3>
+            <ul><li>Bolsas de basura (todas las medidas)</li><li>Guantes y tapabocas</li><li>Canecas y traperos industriales</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="envolver">
+      <div class="rotulo">Por qué por WhatsApp</div>
+      <h2 class="titulo-seccion">Pedir aquí es más rápido que llamar</h2>
+      <div class="ventajas">
+        <div class="ventaja">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l6 6L20 6"/></svg>Presentación exacta</h3>
+          <p>Si un producto viene en varias medidas (como el hipoclorito), el agente te muestra las opciones para que elijas.</p>
+        </div>
+        <div class="ventaja">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg>Respuesta inmediata</h3>
+          <p>El agente atiende al instante, cualquier día. Si pides un asesor, uno te escribe por el mismo chat.</p>
+        </div>
+        <div class="ventaja">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>Cotización antes de pagar</h3>
+          <p>Ves el valor de cada producto en un PDF antes de confirmar. Nada se despacha sin tu aprobación.</p>
+        </div>
+        <div class="ventaja">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Un ID por pedido</h3>
+          <p>Cada solicitud queda con un número único. Escribe 4 en el menú y consulta su estado cuando quieras.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cobertura" id="cobertura">
+    <div class="envolver">
+      <div>
+        <div class="rotulo">Cobertura</div>
+        <h2 class="titulo-seccion">Despachamos en Bogotá y sabana cercana</h2>
+        <p class="intro-seccion">Escríbenos la dirección de tu conjunto y te confirmamos el tiempo de despacho para tu zona.</p>
+        <div class="zonas">
+          <span>Bogotá — todas las localidades</span><span>Chía</span><span>Cota</span><span>Cajicá</span><span>Soacha</span><span>Mosquera</span>
+        </div>
+      </div>
+      <div class="telefono" style="max-width:280px" aria-hidden="true">
+        <div class="pantalla">
+          <div class="topchat"><div class="foto">S</div><div><div>SABAO Distribución</div><small>Cuenta de empresa</small></div></div>
+          <div class="hilo" style="min-height:220px">
+            <div class="burbuja cliente">Mi conjunto queda en Chía, ¿también despachan allá?</div>
+            <div class="burbuja agente">¡Claro! Despachamos en Chía en 3 días hábiles. Cuéntame el nombre de tu conjunto para verificarlo 🏢</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="preguntas">
+    <div class="envolver">
+      <div class="rotulo">Preguntas frecuentes</div>
+      <h2 class="titulo-seccion">Antes de escribirnos</h2>
+      <div class="faq">
+        <details>
+          <summary>¿Hay una cantidad mínima de pedido?</summary>
+          <p>No. Puedes pedir desde un solo producto; el agente cotiza la cantidad exacta que necesites.</p>
+        </details>
+        <details>
+          <summary>¿Cómo pago el pedido?</summary>
+          <p>Al aprobar la cotización, un asesor te confirma el medio de pago disponible para tu copropiedad.</p>
+        </details>
+        <details>
+          <summary>¿Entregan factura electrónica?</summary>
+          <p>Sí. Al pasar a facturación, el agente te pide los datos de la copropiedad y genera la factura en el sistema contable.</p>
+        </details>
+        <details>
+          <summary>¿Qué pasa si no sé la presentación exacta del producto?</summary>
+          <p>No hay problema: escribe el nombre general (por ejemplo "cloro") y el agente te muestra las presentaciones disponibles para que elijas.</p>
+        </details>
+        <details>
+          <summary>¿Puedo hablar con una persona en vez del agente?</summary>
+          <p>Sí, en cualquier momento. Escribe 5 en el menú o pide "asesor" y uno de nuestros asesores te escribe por el mismo chat.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="filo" aria-hidden="true"></div>
+<section class="cierre">
+  <div class="envolver">
+    <h2>¿Le haces la dotación de aseo a tu conjunto esta semana?</h2>
+    <a class="boton whatsapp" id="btn-cierre" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.33 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.38-.49.08-1.11.11-1.8-.11a16.5 16.5 0 0 1-1.65-.61c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.17.01.41-.07.65.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.3.48-.14.17-.3.37-.43.5-.14.14-.3.3-.13.58.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.64.77 1.92.91.29.14.48.21.55.33.07.12.07.68-.17 1.35Z"/></svg>
+      Escríbenos por WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer class="pie">
+  <div class="envolver">
+    <div>
+      <div class="marca">SABAO DISTRIBUCIONES</div>
+      <div class="ayuda">Insumos de aseo para conjuntos residenciales · Bogotá, Colombia</div>
+    </div>
+    <nav>
+      <a href="#catalogo">Qué vendemos</a>
+      <a href="#como-pedir">Cómo pedir</a>
+      <a href="#cobertura">Cobertura</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  for (const id of ['btn-header', 'btn-hero', 'btn-cierre']) {
+    const el = document.getElementById(id);
+    if (el) el.href = ENLACE_WHATSAPP;
+  }
+</script>
+
+</body>
+</html>

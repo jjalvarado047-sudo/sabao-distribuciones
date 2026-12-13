@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jjalvarado047-sudo.github.io/sabao-distribuciones/sitemap.xml

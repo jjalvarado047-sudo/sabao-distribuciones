@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SABAO Distribuciones — papelería, aseo, cafetería y tecnología</title>
+<meta name="description" content="SABAO Distribuciones: papelería, aseo, cafetería y tecnología para propiedad horizontal y empresas en Bogotá. Despacho en 3 días hábiles, pedido por WhatsApp.">
+<link rel="canonical" href="https://jjalvarado047-sudo.github.io/sabao-distribuciones/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SABAO Distribuciones — papelería, aseo, cafetería y tecnología">
+<meta property="og:description" content="SABAO Distribuciones: papelería, aseo, cafetería y tecnología para propiedad horizontal y empresas en Bogotá. Despacho en 3 días hábiles, pedido por WhatsApp.">
+<meta property="og:url" content="https://jjalvarado047-sudo.github.io/sabao-distribuciones/">
+<meta name="claude:search" content="Página corporativa de SABAO DISTRIBUCIONES, comercializadora bogotana de papelería, aseo, cafetería y tecnología para propiedad horizontal y empresas. Explica quiénes son, su propuesta de valor (despacho en 3 días hábiles, llegan donde se les necesite), sus cuatro líneas de producto con las referencias que manejan, un enlace al agente de WhatsApp dedicado a conjuntos residenciales, al cotizador en línea y a Cartelera PH. Verde botella, amarillo hipoclorito y azul trapero, tipografía condensada de rótulo de bodega.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:ital,wght@0,600;0,700;0,900;1,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --frasco: #163A33; --papel: #FFFFFF; --baldosa: #E8EEEB; --salvia: #5F766F; --linea: #CBD7D2;
+    --hipoclorito: #F3C623; --hipoclorito-tinta: #4A3B00; --trapero: #2F6FA8; --vencido: #A9473B;
+    --radio: 10px;
+    --display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+    --cuerpo: "Public Sans", -apple-system, sans-serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--papel); color: var(--frasco); font-family: var(--cuerpo); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--display); font-weight: 800; line-height: 0.95; text-wrap: balance; margin: 0; letter-spacing: 0.2px; }
+  p { margin: 0; }
+  a { color: inherit; }
+  img, svg { max-width: 100%; display: block; }
+  :focus-visible { outline: 3px solid var(--trapero); outline-offset: 2px; }
+  .envolver { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+  @media (max-width: 460px) { .envolver { padding: 0 18px; } }
+
+  .boton { display: inline-flex; align-items: center; gap: 10px; font-family: var(--cuerpo); font-weight: 700; font-size: 1.02rem; padding: 14px 26px; border-radius: 999px; border: none; cursor: pointer; text-decoration: none; white-space: nowrap; }
+  .boton.whatsapp { background: var(--hipoclorito); color: var(--hipoclorito-tinta); }
+  .boton.whatsapp:hover { background: #ffd23f; }
+  .boton.fantasma { background: transparent; color: var(--papel); border: 1.5px solid rgba(244,248,246,.5); }
+  .boton.fantasma:hover { border-color: var(--papel); }
+  .boton.borde { background: transparent; color: var(--frasco); border: 1.5px solid var(--linea); }
+  .boton.borde:hover { border-color: var(--trapero); color: var(--trapero); }
+  .boton svg { width: 20px; height: 20px; flex: none; }
+
+  header.sitio { position: sticky; top: 0; z-index: 20; background: var(--frasco); color: #F4F8F6; }
+  .barra { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 0; }
+  .marca { display: flex; align-items: baseline; gap: 10px; font-family: var(--display); font-size: 1.5rem; font-weight: 800; letter-spacing: .3px; }
+  .marca span { font-family: var(--cuerpo); font-size: .7rem; font-weight: 600; color: #A9C2BA; letter-spacing: .4px; }
+  nav.principal { display: flex; gap: 24px; font-weight: 600; font-size: .92rem; }
+  nav.principal a { color: #DCE8E3; text-decoration: none; }
+  nav.principal a:hover { color: #F4F8F6; }
+  .barra .boton.whatsapp { padding: 10px 20px; font-size: .92rem; }
+  @media (max-width: 960px) { nav.principal { display: none; } }
+
+  .hero { background: var(--frasco); color: #F4F8F6; padding: 60px 0 0; overflow: clip; }
+  .hero .envolver { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; padding-bottom: 52px; }
+  @media (max-width: 920px) { .hero .envolver { grid-template-columns: 1fr; gap: 44px; } .hero { padding-top: 40px; } }
+  .hero h1 { font-size: clamp(2.1rem, 4.2vw, 3.3rem); }
+  .hero .ribete { display: inline-flex; align-items: center; gap: 8px; background: rgba(243,198,35,.14); color: var(--hipoclorito); border: 1px solid rgba(243,198,35,.4); border-radius: 999px; padding: 6px 16px 6px 12px; font-weight: 700; font-size: .82rem; margin-bottom: 22px; }
+  .hero .ribete i { width: 7px; height: 7px; border-radius: 50%; background: var(--hipoclorito); flex: none; }
+  .hero p.intro { margin-top: 22px; font-size: 1.1rem; color: #CBDBD5; max-width: 50ch; }
+  .hero .acciones { margin-top: 34px; display: flex; gap: 14px; flex-wrap: wrap; }
+
+  .escena { position: relative; }
+  .sello { position: absolute; top: -14px; right: -6px; width: 102px; height: 102px; border-radius: 50%; border: 2.5px dashed rgba(243,198,35,.55); color: var(--hipoclorito); display: flex; align-items: center; justify-content: center; text-align: center; transform: rotate(-11deg); z-index: 2; font-family: var(--display); font-weight: 800; font-size: .7rem; line-height: 1.15; letter-spacing: .3px; padding: 6px; background: rgba(22,58,51,.55); backdrop-filter: blur(1px); }
+  @media (max-width: 920px) { .sello { right: 8px; } }
+
+  .telefono { background: #0E2622; border-radius: 34px; padding: 14px; box-shadow: 0 30px 70px rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.06); max-width: 340px; margin: 0 auto; }
+  .pantalla { background: #D9E4DE; border-radius: 22px; overflow: hidden; }
+  .pantalla .topchat { background: var(--frasco); color: #F4F8F6; padding: 14px 16px; display: flex; align-items: center; gap: 10px; font-size: .88rem; font-weight: 700; }
+  .pantalla .topchat .foto { width: 30px; height: 30px; border-radius: 50%; background: var(--hipoclorito); color: var(--hipoclorito-tinta); display: flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 800; }
+  .pantalla .topchat small { display: block; font-weight: 500; color: #A9C2BA; font-size: .72rem; }
+  .hilo { padding: 16px 12px; display: flex; flex-direction: column; gap: 8px; min-height: 340px; }
+  .burbuja { max-width: 86%; padding: 9px 13px; border-radius: 14px; font-size: .82rem; line-height: 1.4; }
+  .burbuja.agente { background: var(--papel); color: #1E3833; align-self: flex-start; border-bottom-left-radius: 3px; }
+  .burbuja.cliente { background: #CFF2B9; color: #163A33; align-self: flex-end; border-bottom-right-radius: 3px; }
+  .burbuja b { color: var(--frasco); }
+
+  .boleta { background: var(--baldosa); border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+  .boleta .envolver { display: grid; grid-template-columns: repeat(4, 1fr); }
+  @media (max-width: 760px) { .boleta .envolver { grid-template-columns: 1fr 1fr; } }
+  .corte { position: relative; padding: 26px 22px; display: flex; gap: 12px; align-items: flex-start; border-left: 1px dashed var(--linea); }
+  .corte:first-child, .corte:nth-child(2n+1) { border-left: none; }
+  @media (max-width: 760px) { .corte:nth-child(2n+1) { border-left: none; } .corte:nth-child(2n) { border-left: 1px dashed var(--linea); } }
+  .corte::before, .corte::after { content: ""; position: absolute; left: -7px; width: 14px; height: 14px; border-radius: 50%; background: var(--papel); border: 1px solid var(--linea); }
+  .corte:first-child::before, .corte:first-child::after, .corte:nth-child(2n+1)::before, .corte:nth-child(2n+1)::after { display: none; }
+  .corte::before { top: -8px; } .corte::after { bottom: -8px; }
+  @media (max-width: 760px) { .corte:nth-child(2n)::before, .corte:nth-child(2n)::after { display: block; } }
+  .corte svg { width: 24px; height: 24px; flex: none; color: var(--trapero); margin-top: 2px; }
+  .corte b { display: block; font-size: .95rem; }
+  .corte span { font-size: .84rem; color: var(--salvia); }
+
+  section { padding: 84px 0; }
+  @media (max-width: 760px) { section { padding: 56px 0; } }
+  .rotulo { font-weight: 700; font-size: .82rem; letter-spacing: .3px; color: var(--trapero); margin-bottom: 10px; }
+  .titulo-seccion { font-size: clamp(1.8rem, 3vw, 2.5rem); max-width: 26ch; }
+  .intro-seccion { margin-top: 16px; color: var(--salvia); font-size: 1.05rem; max-width: 60ch; }
+
+  /* quiénes somos / propuesta de valor: lista con eje, no tarjetas */
+  .ventajas { position: relative; margin-top: 44px; padding-left: 26px; border-left: 1.5px solid var(--linea); }
+  .ventaja { position: relative; padding-bottom: 34px; }
+  .ventaja:last-child { padding-bottom: 0; }
+  .ventaja::before { content: ""; position: absolute; left: -31px; top: 3px; width: 11px; height: 11px; border-radius: 50%; background: var(--hipoclorito); border: 2px solid var(--frasco); }
+  .ventaja h3 { font-size: 1.1rem; font-family: var(--cuerpo); font-weight: 700; display: flex; align-items: center; gap: 10px; }
+  .ventaja h3 svg { width: 20px; height: 20px; color: var(--trapero); flex: none; }
+  .ventaja p { margin-top: 8px; font-size: .95rem; color: var(--salvia); max-width: 58ch; }
+
+  .catalogo { background: var(--baldosa); background-image: radial-gradient(circle, rgba(22,58,51,.06) 1px, transparent 1.2px); background-size: 16px 16px; }
+  .lineas { margin-top: 44px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  @media (max-width: 860px) { .lineas { grid-template-columns: 1fr 1fr; } }
+  .linea { background: var(--papel); border: 1px solid var(--linea); border-radius: var(--radio); overflow: hidden; }
+  .linea .etiqueta { display: flex; align-items: center; justify-content: space-between; padding: 8px 14px; font-family: var(--display); font-weight: 700; font-size: .84rem; letter-spacing: .3px; color: #F4F8F6; }
+  .linea:nth-child(1) .etiqueta { background: var(--trapero); }
+  .linea:nth-child(2) .etiqueta { background: var(--frasco); }
+  .linea:nth-child(3) .etiqueta { background: #5F766F; }
+  .linea:nth-child(4) .etiqueta { background: var(--vencido); }
+  .linea .cuerpo { padding: 22px; }
+  .linea svg { width: 30px; height: 30px; color: var(--frasco); }
+  .linea h3 { font-size: 1.02rem; margin-top: 14px; font-family: var(--cuerpo); font-weight: 700; }
+  .linea p { margin-top: 6px; font-size: .86rem; color: var(--salvia); }
+  .linea ul { margin: 12px 0 0; padding: 0; list-style: none; font-size: .82rem; color: var(--salvia); }
+  .linea li { padding: 3px 0; border-top: 1px dashed var(--linea); }
+  .linea li:first-child { border-top: none; }
+  .catalogo .nota { margin-top: 22px; font-size: .86rem; color: var(--salvia); }
+
+  /* para conjuntos: dos tarjetas destacadas, borde de color en vez de la ficha repetida del catálogo */
+  .destacados { margin-top: 44px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 760px) { .destacados { grid-template-columns: 1fr; } }
+  .destacado { border: 1px solid var(--linea); border-left: 4px solid var(--trapero); border-radius: var(--radio); padding: 28px; background: var(--papel); }
+  .destacado:nth-child(2) { border-left-color: var(--hipoclorito-tinta); }
+  .destacado h3 { font-size: 1.2rem; font-family: var(--cuerpo); font-weight: 700; }
+  .destacado p { margin-top: 10px; color: var(--salvia); font-size: .95rem; }
+  .destacado .boton { margin-top: 18px; }
+
+  .cobertura { background: var(--frasco); color: #F4F8F6; }
+  .cobertura .envolver { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
+  @media (max-width: 820px) { .cobertura .envolver { grid-template-columns: 1fr; } }
+  .cobertura .rotulo { color: var(--hipoclorito); }
+  .cobertura .intro-seccion { color: #BFD4CD; }
+  .datos-contacto { margin-top: 24px; display: flex; flex-direction: column; gap: 12px; font-size: .96rem; }
+  .datos-contacto div { display: flex; gap: 10px; align-items: flex-start; }
+  .datos-contacto svg { width: 20px; height: 20px; color: var(--hipoclorito); flex: none; margin-top: 2px; }
+  .zonas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .zonas span { background: rgba(244,248,246,.08); border: 1px solid rgba(244,248,246,.18); padding: 7px 14px; border-radius: 999px; font-size: .86rem; }
+  .cartelera { margin-top: 28px; padding: 20px; border: 1px solid rgba(244,248,246,.18); border-radius: var(--radio); background: rgba(244,248,246,.05); }
+  .cartelera a.enlace { color: var(--hipoclorito); font-weight: 700; text-decoration: none; }
+  .cartelera a.enlace:hover { text-decoration: underline; }
+
+  .filo { height: 14px; background: repeating-linear-gradient(-45deg, var(--hipoclorito) 0 22px, var(--frasco) 22px 44px); }
+
+  .cierre { background: var(--hipoclorito); color: var(--hipoclorito-tinta); }
+  .cierre .envolver { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .cierre h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); max-width: 20ch; }
+  .cierre .boton.whatsapp { background: var(--frasco); color: #F4F8F6; }
+  .cierre .boton.whatsapp:hover { background: #1D4A41; }
+
+  footer.pie { background: #0E2622; color: #9FB8B1; padding: 40px 0 28px; font-size: .86rem; }
+  footer.pie .envolver { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  footer.pie .marca { color: #F4F8F6; font-size: 1.1rem; }
+  footer.pie nav { display: flex; gap: 18px; flex-wrap: wrap; }
+  footer.pie a { text-decoration: none; color: #9FB8B1; }
+  footer.pie a:hover { color: #F4F8F6; }
+  footer.pie .ayuda { margin-top: 16px; font-size: .8rem; color: #6F8D86; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .aparece { animation: subir .5s ease both; }
+    @keyframes subir { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+
+<!-- Número de WhatsApp Business de SABAO: cámbialo aquí por el real antes de compartir la página -->
+<script>
+  const WHATSAPP_NUMERO = "573000000000"; // TODO: reemplazar por el número real de WhatsApp Business
+  const WHATSAPP_MSJ = encodeURIComponent("Hola, quiero conocer el catálogo de SABAO Distribuciones (papelería, aseo, cafetería y tecnología).");
+  const ENLACE_WHATSAPP = `https://wa.me/${WHATSAPP_NUMERO}?text=${WHATSAPP_MSJ}`;
+</script>
+
+<header class="sitio">
+  <div class="envolver barra">
+    <div class="marca">SABAO <span>DISTRIBUCIONES</span></div>
+    <nav class="principal">
+      <a href="#quienes-somos">Quiénes somos</a>
+      <a href="#catalogo">Qué ofrecemos</a>
+      <a href="conjuntos.html">Conjuntos residenciales</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="boton whatsapp" id="btn-header" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.33 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.38-.49.08-1.11.11-1.8-.11a16.5 16.5 0 0 1-1.65-.61c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.17.01.41-.07.65.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.3.48-.14.17-.3.37-.43.5-.14.14-.3.3-.13.58.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.64.77 1.92.91.29.14.48.21.55.33.07.12.07.68-.17 1.35Z"/></svg>
+      Pedir por WhatsApp
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="envolver">
+      <div class="aparece">
+        <span class="ribete"><i></i>Equipamiento y servicios empresariales</span>
+        <h1>Papelería, aseo, cafetería y tecnología, en un solo proveedor.</h1>
+        <p class="intro">Somos una comercializadora bogotana enfocada en propiedad horizontal y empresas. Un amplio catálogo, todas las marcas y referencias, y un pedido que se arma por WhatsApp.</p>
+        <div class="acciones">
+          <a class="boton whatsapp" id="btn-hero" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.33 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.38-.49.08-1.11.11-1.8-.11a16.5 16.5 0 0 1-1.65-.61c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.17.01.41-.07.65.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.3.48-.14.17-.3.37-.43.5-.14.14-.3.3-.13.58.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.64.77 1.92.91.29.14.48.21.55.33.07.12.07.68-.17 1.35Z"/></svg>
+            Hacer un pedido
+          </a>
+          <a class="boton fantasma" href="#catalogo">Ver qué ofrecemos</a>
+        </div>
+      </div>
+
+      <div class="escena aparece" style="animation-delay:.1s">
+        <div class="sello" aria-hidden="true">MANEJAMOS<br>TODAS LAS<br>MARCAS</div>
+        <div class="telefono">
+          <div class="pantalla">
+            <div class="topchat">
+              <div class="foto">S</div>
+              <div><div>SABAO Distribución</div><small>Cuenta de empresa</small></div>
+            </div>
+            <div class="hilo">
+              <div class="burbuja agente">¡Hola! 👋 Bienvenido a <b>SABAO DISTRIBUCIONES</b>: papelería, aseo, cafetería y tecnología para tu empresa o conjunto.</div>
+              <div class="burbuja agente">¿Qué necesitas hoy?</div>
+              <div class="burbuja cliente">Necesito tóner para la impresora de la oficina</div>
+              <div class="burbuja agente">Claro 🖨️ Cuéntanos la marca o referencia de tu impresora y te cotizamos el original.</div>
+              <div class="burbuja cliente">También café y vasos desechables para la sala de juntas</div>
+              <div class="burbuja agente">Perfecto, lo agrego a tu cotización. Uno de nuestros asesores te confirma todo por este mismo chat ✅</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="boleta">
+      <div class="envolver">
+        <div class="corte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg>
+          <div><b>Despacho en 3 días hábiles</b><span>desde que apruebas el pedido</span></div>
+        </div>
+        <div class="corte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12l6 6L20 6"/></svg>
+          <div><b>Todas las marcas</b><span>y referencias del mercado</span></div>
+        </div>
+        <div class="corte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+          <div><b>Factura electrónica</b><span>según el régimen de tu empresa o copropiedad</span></div>
+        </div>
+        <div class="corte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 7 0 0 1 14 0v2"/><circle cx="17" cy="7" r="3" opacity=".6"/></svg>
+          <div><b>Atención personalizada</b><span>un asesor te acompaña por WhatsApp</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quienes-somos">
+    <div class="envolver">
+      <div class="rotulo">Quiénes somos</div>
+      <h2 class="titulo-seccion">Una sola empresa para abastecer tu copropiedad o tu oficina</h2>
+      <p class="intro-seccion">SABAO es una comercializadora de insumos de aseo, papelería, cafetería y tecnología, con un catálogo amplio y servicio personalizado. Atendemos sobre todo a la propiedad horizontal, pero también a empresas que necesitan un solo proveedor confiable.</p>
+      <div class="ventajas">
+        <div class="ventaja">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>Llegamos donde lo necesites</h3>
+          <p>Trabajamos con copropiedades y empresas en Bogotá y la sabana, sin importar el tamaño del pedido.</p>
+        </div>
+        <div class="ventaja">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Despacho en máximo 3 días hábiles</h3>
+          <p>Desde que apruebas la cotización, tu pedido queda listo para entrega en 3 días hábiles o menos.</p>
+        </div>
+        <div class="ventaja">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Velamos por tu satisfacción</h3>
+          <p>Un asesor hace seguimiento a cada pedido; nuestra misión es que no te falte lo que necesitas, cuando lo necesitas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalogo" id="catalogo">
+    <div class="envolver">
+      <div class="rotulo">Qué ofrecemos</div>
+      <h2 class="titulo-seccion">Cuatro líneas, un solo pedido</h2>
+      <p class="intro-seccion">Manejamos todas las marcas y referencias. Si no ves algo en la lista, pregúntanos: seguramente lo conseguimos.</p>
+      <div class="lineas">
+        <div class="linea">
+          <div class="etiqueta"><span>LÍNEA 01</span><span>ASEO</span></div>
+          <div class="cuerpo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21l6-6"/><path d="M9.5 15.5 14 11a4 4 0 1 0-5-5L4.5 10.5"/><path d="M14 11l6 6"/></svg>
+            <h3>Higiene y aseo de alta calidad</h3>
+            <ul><li>Dispensadores</li><li>Detergentes y desinfectantes</li><li>Ambientadores</li><li>Limpiones, toallas y paños</li><li>Jabones y gel antibacterial</li><li>Papel higiénico</li></ul>
+          </div>
+        </div>
+        <div class="linea">
+          <div class="etiqueta"><span>LÍNEA 02</span><span>PAPELERÍA</span></div>
+          <div class="cuerpo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+            <h3>Para la oficina y la administración</h3>
+            <ul><li>Cuadernos y bolígrafos</li><li>Perforadoras y cosedoras</li><li>Adhesivos y archivo</li><li>Papel copia</li><li>Tóners, cartuchos y fusores</li><li>Kits de mantenimiento de impresión</li></ul>
+          </div>
+        </div>
+        <div class="linea">
+          <div class="etiqueta"><span>LÍNEA 03</span><span>CAFETERÍA</span></div>
+          <div class="cuerpo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Z"/><path d="M16 9h2a2 2 0 0 1 0 4h-2"/><path d="M6 2v2M9 2v2M12 2v2"/></svg>
+            <h3>Bienestar para tu equipo</h3>
+            <ul><li>Café instantáneo y de grano</li><li>Azúcar y endulzante</li><li>Té y aromáticas</li><li>Desechables</li></ul>
+          </div>
+        </div>
+        <div class="linea">
+          <div class="etiqueta"><span>LÍNEA 04</span><span>TECNOLOGÍA</span></div>
+          <div class="cuerpo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+            <h3>Equipos a la medida</h3>
+            <ul><li>Televisores</li><li>Impresoras</li><li>Tablets</li><li>Teléfonos y celulares</li><li>Equipos de cómputo</li></ul>
+          </div>
+        </div>
+      </div>
+      <p class="nota">Todo se cotiza directo por WhatsApp, según marca, presentación y cantidad.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="envolver">
+      <div class="rotulo">Para conjuntos residenciales</div>
+      <h2 class="titulo-seccion">Si administras un conjunto, tenemos un atajo</h2>
+      <p class="intro-seccion">Construido para la propiedad horizontal, además del catálogo general de esta página.</p>
+      <div class="destacados" style="grid-template-columns: 1fr;">
+        <div class="destacado">
+          <h3>Agente de WhatsApp para tu conjunto</h3>
+          <p>Un asistente automático atiende pedidos, cotizaciones y facturas de aseo las 24 horas, cualquier día de la semana.</p>
+          <a class="boton borde" href="conjuntos.html">Conocer el agente →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cobertura" id="contacto">
+    <div class="envolver">
+      <div>
+        <div class="rotulo">Contacto</div>
+        <h2 class="titulo-seccion">Escríbenos y te atendemos por WhatsApp</h2>
+        <p class="intro-seccion">Despachamos en Bogotá y la sabana cercana. Cuéntanos qué necesitas y un asesor te confirma el tiempo de entrega para tu zona.</p>
+        <div class="datos-contacto">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Bogotá, Cra 8 # 160a - 40</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span>Tel. 305 448 7657</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4V4Z"/><path d="m4 7 8 6 8-6"/></svg><span>sabao.distribuciones@gmail.com</span></div>
+        </div>
+        <div class="zonas">
+          <span>Bogotá — todas las localidades</span><span>Chía</span><span>Cota</span><span>Cajicá</span><span>Soacha</span><span>Mosquera</span>
+        </div>
+        <div class="cartelera">
+          ¿Administras un conjunto? Revisa las convocatorias abiertas de tu copropiedad en <a class="enlace" href="https://cartelera-ph.pages.dev/" target="_blank" rel="noopener">Cartelera PH ↗</a>
+        </div>
+      </div>
+      <div class="telefono" style="max-width:280px" aria-hidden="true">
+        <div class="pantalla">
+          <div class="topchat"><div class="foto">S</div><div><div>SABAO Distribución</div><small>Cuenta de empresa</small></div></div>
+          <div class="hilo" style="min-height:220px">
+            <div class="burbuja cliente">Mi oficina queda en Chía, ¿también despachan allá?</div>
+            <div class="burbuja agente">¡Claro! Despachamos en Chía en 3 días hábiles. Cuéntanos qué necesitas y te cotizamos 🏢</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="filo" aria-hidden="true"></div>
+<section class="cierre">
+  <div class="envolver">
+    <h2>¿Hacemos el pedido de tu empresa o conjunto esta semana?</h2>
+    <a class="boton whatsapp" id="btn-cierre" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.33 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.38-.49.08-1.11.11-1.8-.11a16.5 16.5 0 0 1-1.65-.61c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.17.01.41-.07.65.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.3.48-.14.17-.3.37-.43.5-.14.14-.3.3-.13.58.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.64.77 1.92.91.29.14.48.21.55.33.07.12.07.68-.17 1.35Z"/></svg>
+      Escríbenos por WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer class="pie">
+  <div class="envolver">
+    <div>
+      <div class="marca">SABAO DISTRIBUCIONES</div>
+      <div class="ayuda">Papelería, aseo, cafetería y tecnología · Bogotá, Cra 8 # 160a - 40 · Tel. 305 448 7657</div>
+    </div>
+    <nav>
+      <a href="#quienes-somos">Quiénes somos</a>
+      <a href="#catalogo">Qué ofrecemos</a>
+      <a href="conjuntos.html">Conjuntos residenciales</a>
+      <a href="https://cartelera-ph.pages.dev/" target="_blank" rel="noopener">Cartelera PH ↗</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  for (const id of ['btn-header', 'btn-hero', 'btn-cierre']) {
+    const el = document.getElementById(id);
+    if (el) el.href = ENLACE_WHATSAPP;
+  }
+</script>
+
+</body>
+</html>
